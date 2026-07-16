@@ -3,7 +3,7 @@ from __future__ import annotations
 from typing import TYPE_CHECKING, Callable
 
 from PyQt6.QtWidgets import QSizePolicy, QWidget
-from vstools import vs, vs_object
+from vstools import vs, VSObject
 
 from ..core import Frame, GraphicsView, VideoOutput, VideoOutputNode, main_window
 from .abstract import AbstractPlugin
@@ -20,7 +20,7 @@ __all__ = [
 ]
 
 
-class PluginVideoOutputs(vs_object, dict[VideoOutput, VideoOutput]):
+class PluginVideoOutputs(VSObject, dict[VideoOutput, VideoOutput]):
     def __init__(self, main: MainWindow | None = None) -> None:
         self.main = main or main_window()
 

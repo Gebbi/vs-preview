@@ -291,7 +291,7 @@ class MainSettings(AbstractToolbarSettings):
 
     @property
     def output_primaries_zimg(self) -> int:
-        from vstools.enums.color import Primaries
+        from vstools import Primaries
         return Primaries([1, 12][self.primaries_combobox.currentIndex()])
 
     @property

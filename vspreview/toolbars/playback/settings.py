@@ -4,7 +4,7 @@ from typing import Any
 
 from PyQt6.QtCore import Qt
 from PyQt6.QtWidgets import QComboBox, QLabel
-from vstools.functions.utils import DitherType
+from vstools import DitherType
 
 from ...core import AbstractToolbarSettings, ComboBox, Frame, HBoxLayout, SpinBox, try_load
 from ...main import MainSettings
