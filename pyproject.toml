@@ -23,8 +23,8 @@ classifiers = [
 ]
 dependencies = [
     "VapourSynth>=69",
-    "jetpytools>=2.2.6,<3.0.0",
-    "vsjetpack>=1.1.0",
+    "jetpytools>=3.0.0,<4.0.0",
+    "vsjetpack>=2.0.0",
     "vsjetengine>=1.2.0",
     "PyQt6~=6.10.0",
     "PyQt6-sip~=13.10.0",
